@@ -3,7 +3,7 @@
 [![PyPI Version](https://img.shields.io/pypi/v/pyfru)](https://pypi.org/project/pyfru/)
 [![Crates.io Version](https://img.shields.io/crates/v/fru-arrow)](https://crates.io/crates/fru-arrow)
 
-[Link to preprint](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6864991) |
+[Software X paper](https://doi.org/10.1016/j.softx.2026.102918) |
 [Pyfru docs](https://kpiwonski.github.io/fru-arrow/) |
 [R version](https://cran.r-project.org/web/packages/fru/index.html)
 

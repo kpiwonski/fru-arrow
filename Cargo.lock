@@ -58,7 +58,7 @@ checksum = "edd0f118536f44f5ccd48bcb8b111bdc3de888b58c74639dfb034a357d0f206d"
 
 [[package]]
 name = "fru-arrow"
-version = "0.1.1"
+version = "0.1.2"
 dependencies = [
  "minarrow",
  "postcard",
@@ -132,11 +132,10 @@ checksum = "5e5032e24019045c762d3c0f28f5b6b8bbf38563a65908389bf7978758920897"
 
 [[package]]
 name = "minarrow"
-version = "0.16.2"
+version = "0.19.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ec048e9b7a43abce573068b7f4e220b82a78e44d19c2888e31527efa7a4be109"
+checksum = "5d92b7d320b6a2f2b2a022dbffcf05bf89cbdc9a756784eb6c9044920721626d"
 dependencies = [
- "libc",
  "log",
  "num-traits",
  "vec64",
@@ -144,9 +143,9 @@ dependencies = [
 
 [[package]]
 name = "minarrow-pyo3"
-version = "0.16.2"
+version = "0.19.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "04715122437a0fe1c467fa6d993ec4a0569d8a0ecfe6acacde282da38c3fb582"
+checksum = "585f85510bad8b3a282b77c9172be5003bf0cfa775e7e99e452d639eaa40c6ca"
 dependencies = [
  "minarrow",
  "pyo3",
@@ -177,9 +176,9 @@ checksum = "c33a9471896f1c69cecef8d20cbe2f7accd12527ce60845ff44c153bb2a21b49"
 
 [[package]]
 name = "postcard"
-version = "1.1.3"
+version = "1.2.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "6764c3b5dd454e283a30e6dfe78e9b31096d9e32036b5d1eaac7a6119ccb9a24"
+checksum = "5431b3dcfdf6d1985c87d11f267a171c0dec0a8cd544c6727b747d36365f1fca"
 dependencies = [
  "cobs",
  "embedded-io 0.4.0",
@@ -208,7 +207,7 @@ dependencies = [
 
 [[package]]
 name = "pyfru"
-version = "0.1.1"
+version = "0.1.2"
 dependencies = [
  "fru-arrow",
  "minarrow",
@@ -428,9 +427,9 @@ checksum = "e6e4313cd5fcd3dad5cafa179702e2b244f760991f45397d14d4ebf38247da75"
 
 [[package]]
 name = "vec64"
-version = "0.4.7"
+version = "0.5.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e14d6d15c0dbb3d2929a916fe20a15e7d04e787c9fbc29b3940e0654b11482c6"
+checksum = "8af6b3f149c2d27972bdfaa5b3499cd3969efbf5a5cc04c05988147deb513c85"
 
 [[package]]
 name = "wasip2"
